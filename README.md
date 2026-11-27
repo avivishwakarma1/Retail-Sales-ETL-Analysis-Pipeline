@@ -1,4 +1,4 @@
-# Retail Sales ETL Pipeline
+# Retail Sales ETL & Analysis Pipeline
 
 An end-to-end beginner data engineering project using Python, Pandas,
 PySpark, SQLite and SQL.
